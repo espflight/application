@@ -1,6 +1,6 @@
 # ESPFlight Application v1.0.0
 
-First public Android release of the ESPFlight Application.
+Release notes for the first Android release baseline of the ESPFlight Application. This maintained copy clarifies current distribution status without changing the historical release tag.
 
 ESPFlight Application is the official companion app for discovering, configuring, monitoring, and controlling compatible ESPFlight-based drones.
 
@@ -14,7 +14,7 @@ ESPFlight Application is the official companion app for discovering, configuring
 - Takeoff and Landing flows
 - PID configuration and tuning
 - Flight-state and failsafe feedback
-- ESPFlight Protocol 2 compatibility
+- ESPFlight Protocol (EFP) compatibility
 - English and Persian interface support
 
 ## Validated Release Baseline
@@ -30,22 +30,24 @@ The assisted Landing flow uses the validated application throttle ramp from 1500
 
 ## Release Assets
 
+The published release page had no attached APK or checksum assets when checked on 29 November 2026. The following filenames describe the expected release files, not current availability.
+
 - `ESPFlight_Application_v1.0.0.apk`
 - `ESPFlight_Application_v1.0.0.sha256`
 
-Validated APK SHA-256:
+Previously documented APK SHA-256 (not independently verified against an attached binary):
 
 `936d1065f7f7a5efcbe303851db138e64e33983be88ee9dd29763d761a0d2025`
 
 ## Installation
 
-Download the APK only from the official ESPFlight website or the official `espflight/application` GitHub Releases page.
+Check the [official application page](https://espflight.com/app/) or [GitHub release page](https://github.com/espflight/application/releases/tag/v1.0.0). Stop if the official APK or checksum is unavailable, or if the computed hash does not match.
 
 Android may ask for permission to install applications from the browser or file manager used to open the APK. Review the prompt carefully and disable that permission again afterward if you do not need it.
 
 ## Safety
 
-ESPFlight Application can control real motors and flying hardware. Verify the connected Drone, control directions, ARM / DISARM behavior, and failsafe operation before flight. Perform initial tests with propellers removed whenever practical.
+ESPFlight Application can control real motors and flying hardware. Verify the connected drone, control directions, ARM / DISARM behavior, and failsafe operation before flight. Perform initial tests with propellers removed whenever practical.
 
 ## License
 
