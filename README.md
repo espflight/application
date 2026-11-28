@@ -12,20 +12,18 @@ The application works together with ESPFlight Firmware to provide a practical in
 
 ## Current Release
 
-**ESPFlight Application v1.0.0** is the current public Android release.
+**ESPFlight Application v1.0.0** is the documented Android release baseline. The [release page](https://github.com/espflight/application/releases/tag/v1.0.0) is published, but its APK and checksum assets were not attached when checked on 29 November 2026.
 
 The release APK was validated with ESPFlight Firmware v1.0.0 and the ESPFlight Hardware Reference v1.0.
 
-Official release files are available from the [v1.0.0 Release](https://github.com/espflight/application/releases/tag/v1.0.0) and are linked from the ESPFlight website.
+Check the [official application page](https://espflight.com/app/) and the [v1.0.0 Release](https://github.com/espflight/application/releases/tag/v1.0.0) for availability. Do not proceed with installation until the official APK and checksum are available and the computed SHA-256 matches.
 
-**[Download ESPFlight Application v1.0.0 for Android](https://github.com/espflight/application/releases/download/v1.0.0/ESPFlight_Application_v1.0.0.apk)**
-
-Release assets:
+Expected release assets (not confirmed available):
 
 - `ESPFlight_Application_v1.0.0.apk`
 - `ESPFlight_Application_v1.0.0.sha256`
 
-SHA-256 for the validated v1.0.0 APK:
+Previously documented SHA-256 for the v1.0.0 APK (not independently verified against a downloadable file):
 
 `936d1065f7f7a5efcbe303851db138e64e33983be88ee9dd29763d761a0d2025`
 
@@ -51,7 +49,7 @@ ESPFlight Application provides:
 * PID configuration
 * Flight-state monitoring
 * Configuration tools
-* Support for ESPFlight communication protocols
+* Compatibility with ESPFlight Protocol (EFP)
 
 Available features may depend on the firmware version and hardware configuration.
 
@@ -59,9 +57,15 @@ Available features may depend on the firmware version and hardware configuration
 
 ESPFlight Application is designed for use with compatible versions of ESPFlight Firmware.
 
-Firmware and Application communication protocol versions must be compatible.
+The firmware and application must implement compatible ESPFlight Protocol (EFP) behavior. The name EFP does not change the underlying compatibility checks.
 
 For the v1.0 release baseline, use ESPFlight Application v1.0.0 with ESPFlight Firmware v1.0.0 and compatible ESPFlight-based hardware.
+
+## Accounts, boards and support
+
+The maintained platform documentation describes verified email accounts for local control, nonexclusive association of multiple compatible boards with an account, and online account services separate from local Wi-Fi flight communication. A board association is not proof of physical ownership or control authority. Voluntary donations do not unlock features or grant special account access in the current documented model.
+
+These statements describe the maintained platform model, not proof that an older released APK implements the latest source changes. Check the [application guide](https://espflight.com/docs/) and release availability before use.
 
 ## Source Code
 
@@ -85,11 +89,12 @@ ESPFlight Application can control real motors and flying hardware.
 
 Before flight:
 
-* Verify the connected Drone.
+* Verify the connected drone.
 * Verify firmware and hardware configuration.
 * Verify control directions.
 * Verify ARM / DISARM operation.
 * Verify failsafe behavior.
+* Complete initial bench validation without propellers before attempting flight.
 * Keep people, animals, and property clear during testing.
 
 Use ESPFlight responsibly and follow applicable local laws and safety requirements.
