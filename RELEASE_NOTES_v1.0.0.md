@@ -19,25 +19,29 @@ ESPFlight Application is the official companion app for discovering, configuring
 
 ## Validated Release Baseline
 
-This release was validated with:
+The documented compatibility baseline and verified package metadata are:
 
 - ESPFlight Firmware v1.0.0
 - ESPFlight Hardware Reference v1.0
 - Android application ID: `com.espflight.app`
 - Application version: `1.0.0`
+- Android build code: `5`
+- Android minimum API: 24 (Android 7.0); target API: 36
+- Universal APK: `arm64-v8a`, `armeabi-v7a`, `x86_64`
+- APK size: 56,754,438 bytes
 
 The assisted Landing flow uses the validated application throttle ramp from 1500 to 1050 over approximately 3 seconds. Firmware safety and final-disarm conditions remain authoritative.
 
 ## Release Assets
 
-The published release page had no attached APK or checksum assets when checked on 29 November 2026. The following filenames describe the expected release files, not current availability.
+The signed APK prepared for distribution was checked on 1 December 2026 against the project release certificate and its signed content digest. Obtain the following files only from the official release Assets section when both are attached.
 
 - `ESPFlight_Application_v1.0.0.apk`
 - `ESPFlight_Application_v1.0.0.sha256`
 
-Previously documented APK SHA-256 (not independently verified against an attached binary):
+SHA-256 computed from the verified signed APK:
 
-`936d1065f7f7a5efcbe303851db138e64e33983be88ee9dd29763d761a0d2025`
+`e8347f5734f8e73bcaf9e49fb0c8da8397919e2db0915c1f7d1964a1c76814b9`
 
 ## Installation
 
