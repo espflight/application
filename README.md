@@ -12,20 +12,20 @@ The application works together with ESPFlight Firmware to provide a practical in
 
 ## Current Release
 
-**ESPFlight Application v1.0.0** is the documented Android release baseline. The [release page](https://github.com/espflight/application/releases/tag/v1.0.0) is published, but its APK and checksum assets were not attached when checked on 29 November 2026.
+**ESPFlight Application v1.0.0** is the Android release baseline. The signed Universal APK prepared for distribution was checked on 1 December 2026 against the project release certificate. Obtain it only from the [official release](https://github.com/espflight/application/releases/tag/v1.0.0) when both release assets are attached.
 
-The release APK was validated with ESPFlight Firmware v1.0.0 and the ESPFlight Hardware Reference v1.0.
+The compatibility baseline is ESPFlight Firmware v1.0.0 and ESPFlight Hardware Reference v1.0. The verified package metadata is Android package `com.espflight.app`, version `1.0.0`, build code `5`, minimum API 24, target API 36, and native architectures `arm64-v8a`, `armeabi-v7a`, and `x86_64`. Complete physical validation before flight.
 
 Check the [official application page](https://espflight.com/app/) and the [v1.0.0 Release](https://github.com/espflight/application/releases/tag/v1.0.0) for availability. Do not proceed with installation until the official APK and checksum are available and the computed SHA-256 matches.
 
-Expected release assets (not confirmed available):
+Official release filenames (check the Assets section before downloading):
 
 - `ESPFlight_Application_v1.0.0.apk`
 - `ESPFlight_Application_v1.0.0.sha256`
 
-Previously documented SHA-256 for the v1.0.0 APK (not independently verified against a downloadable file):
+SHA-256 computed from the verified signed APK (56,754,438 bytes):
 
-`936d1065f7f7a5efcbe303851db138e64e33983be88ee9dd29763d761a0d2025`
+`e8347f5734f8e73bcaf9e49fb0c8da8397919e2db0915c1f7d1964a1c76814b9`
 
 Do not download or install repackaged versions of ESPFlight Application from untrusted sources.
 
